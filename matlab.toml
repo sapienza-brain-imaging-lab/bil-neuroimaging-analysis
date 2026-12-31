@@ -1,0 +1,38 @@
+name = "BIL Neuroimaging Analysis Toolbox"
+
+[folders]
+path = [
+    "toolbox",
+]
+
+[project]
+summary = "Statistical analysis of functional brain images on volumes and cortical surfaces"
+
+[project.labels."Toolbox - Toolbox1"]
+"Toolbox Image File" = [
+]
+"Getting Started Guide" = [
+]
+"App Gallery File" = [
+]
+
+[[package]]
+supported-platforms = [
+    "windows",
+    "linux",
+    "macos",
+]
+release-compatibility = ">=24.2.*"
+use-license-bsd = false
+output-folder = "release"
+output-file-name = "bil-neuroimaging-analysis.mltbx"
+provider.organization = "Sapienza University"
+provider.name = "Gaspare Galati"
+provider.email = "gaspare.galati@uniroma1.it"
+name = "BILNeuroimagingAnalysisToolbox"
+description = "Estimate general linear models of one subject or of a group, threshold their results, compare multivariate patterns, and estimate dynamic causal models, on volumes and cortical surfaces. SPM is needed"
+display-name = "BIL Neuroimaging Analysis Toolbox"
+summary = "Statistical analysis of functional brain images on volumes and cortical surfaces"
+package-root = "toolbox"
+version = "0.1.0"
+id = "df370e3c-8ab7-41ca-8ee3-b60de49f3f9c"
